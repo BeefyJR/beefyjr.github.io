@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.beefyjr.twa",
+        "sha256_cert_fingerprints": ["56:1A:F1:03:1A:38:2A:35:1C:7C:CE:FD:4C:F2:A1:25:3A:6B:7F:AC:ED:3B:EE:C0:29:BF:E0:15:A0:AD:FA:5A"]
+      }
+    }]
